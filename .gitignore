@@ -1,0 +1,11 @@
+# Virtual environment
+venv/
+
+# ChromaDB database files
+chroma_db/
+
+# Temporary files
+temp_*
+
+# OS generated files
+.DS_Store
